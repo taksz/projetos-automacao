@@ -1,0 +1,9 @@
+[submodule "radar-vagas"]
+	path = radar-vagas
+	url = https://github.com/taksz/radar-vagas.git
+[submodule "rastreador-precos"]
+	path = rastreador-precos
+	url = https://github.com/taksz/rastreador-precos.git
+[submodule "gestor-anuncios"]
+	path = gestor-anuncios
+	url = https://github.com/taksz/gestor-anuncios.git
